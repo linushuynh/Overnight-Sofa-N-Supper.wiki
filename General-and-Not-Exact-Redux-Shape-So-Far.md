@@ -1,5 +1,5 @@
  state: {
 <br />
-    users: { /* Current Users here */ }
+    user: { /* Current User here */ }
 <br />
  }
