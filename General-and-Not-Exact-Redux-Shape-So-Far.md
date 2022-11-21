@@ -1,7 +1,13 @@
  state: {
-<br />
-    user: { /* Current User here */ },
-<br />
-    Spots: { }
-<br />
+    * session: {
+      * *  user: { /* Current User here */ },
+    },
+    * spots: {
+      * *  Spots
+      * *  spotById
+      * *  userSpots
+    },
+    * reviewState: {
+       * * reviews
+    }
  }
